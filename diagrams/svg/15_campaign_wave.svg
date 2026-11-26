@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1252" height="732" viewBox="-6 -6 1252 732">
+<rect x="-6.0" y="-6.0" width="1252.0" height="732.0" fill="#FFFFFF"/>
+<rect x="6.0" y="6.0" width="1228.0" height="708.0" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M6.0,6.0 L139.0,6.0 L139.0,24.0 L129.0,34.0 L6.0,34.0 Z" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="580.0" y="180.0" width="120.0" height="40.0" rx="12.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="580.0" y="380.0" width="120.0" height="40.0" rx="12.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="170.0" y="380.0" width="120.0" height="40.0" rx="12.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="994.9" y="380.0" width="130.2" height="40.0" rx="12.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="580.0" y="540.0" width="120.0" height="40.0" rx="12.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<ellipse cx="640.0" cy="70.0" rx="11.0" ry="11.0" fill="#000000" stroke="#000000" stroke-width="1.0"/>
+<path d="M640.00,81.00 L640.00,180.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M644.50,170.00 L640.00,180.00 L635.50,170.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M640.00,220.00 L640.00,380.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M644.50,370.00 L640.00,380.00 L635.50,370.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M680.00,380.00 L680.00,350.00 L750.00,350.00 L750.00,392.00 L700.00,392.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M710.00,396.50 L700.00,392.00 L710.00,387.50" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M640.00,420.00 L640.00,540.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M644.50,530.00 L640.00,540.00 L635.50,530.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M580.00,400.00 L290.00,400.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M300.00,404.50 L290.00,400.00 L300.00,395.50" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M700.00,412.00 L994.90,412.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M984.90,407.50 L994.90,412.00 L984.90,416.50" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M700.00,200.00 L1060.00,200.00 L1060.00,380.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M1064.50,370.00 L1060.00,380.00 L1055.50,370.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<circle cx="640.0" cy="670.0" r="12.0" fill="none" stroke="#000000" stroke-width="1.0"/>
+<circle cx="640.0" cy="670.0" r="7.199999999999999" fill="#000000" stroke="none"/>
+<path d="M640.00,580.00 L640.00,658.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M644.50,648.00 L640.00,658.00 L635.50,648.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<circle cx="230.0" cy="560.0" r="12.0" fill="none" stroke="#000000" stroke-width="1.0"/>
+<circle cx="230.0" cy="560.0" r="7.199999999999999" fill="#000000" stroke="none"/>
+<path d="M230.00,420.00 L230.00,548.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M234.50,538.00 L230.00,548.00 L225.50,538.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<circle cx="1060.0" cy="560.0" r="12.0" fill="none" stroke="#000000" stroke-width="1.0"/>
+<circle cx="1060.0" cy="560.0" r="7.199999999999999" fill="#000000" stroke="none"/>
+<path d="M1060.00,420.00 L1060.00,548.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<path d="M1064.50,538.00 L1060.00,548.00 L1055.50,538.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<foreignObject x="6.00" y="6.00" width="533.00" height="28.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:533.00px;height:28.00px;display:flex;justify-content:flex-start;align-items:flex-start;padding:2.0px 402.0px 2.0px 8.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:left;word-wrap:break-word;max-width:100%">campaign_wave</div></div></foreignObject>
+<foreignObject x="580.00" y="180.00" width="120.00" height="40.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:40.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">PLANNED</div></div></foreignObject>
+<foreignObject x="580.00" y="380.00" width="120.00" height="40.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:40.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">ACTIVE</div></div></foreignObject>
+<foreignObject x="170.00" y="380.00" width="120.00" height="40.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:40.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">FAILED</div></div></foreignObject>
+<foreignObject x="994.90" y="380.00" width="130.20" height="40.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:130.20px;height:40.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">CANCELLED</div></div></foreignObject>
+<foreignObject x="580.00" y="540.00" width="120.00" height="40.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:40.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">PASSED</div></div></foreignObject>
+<foreignObject x="145.70" y="-164.60" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">campaign starts / create waves</div></div></foreignObject>
+<foreignObject x="-93.00" y="-4.60" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">previous wave PASSED, or this is wave 1</div></div></foreignObject>
+<foreignObject x="252.80" y="41.50" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">gate = WAIT [unresolved tasks<br/>or soak in progress]</div></div></foreignObject>
+<foreignObject x="166.50" y="171.60" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">gate = ADVANCE [no unresolved tasks,<br/>success ≥ target, soak over]<br/>/ open next wave</div></div></foreignObject>
+<foreignObject x="-170.00" y="79.50" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">gate = PAUSE [success &lt; target]<br/>/ campaign PAUSED</div></div></foreignObject>
+<foreignObject x="260.05" y="127.40" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">campaign cancelled</div></div></foreignObject>
+<foreignObject x="394.40" y="-112.60" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">campaign cancelled</div></div></foreignObject>
+</svg>
