@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="720" viewBox="0 0 1130 720">
+<rect x="0" y="0" width="1130.0" height="720.0" fill="#FFFFFF"/>
+<rect x="15.0" y="94.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="285.0" y="94.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="630.0" y="94.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="285.0" y="304.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="630.0" y="304.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="970.0" y="304.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="285.0" y="494.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="630.0" y="494.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="630.0" y="644.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="519.3" y="376.0" width="141.4" height="78.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="519.3" y="376.0" width="141.4" height="32.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<path d="M285.00,110.00 L135.00,110.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="135.00" y1="117.00" x2="149.00" y2="110.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="135.00" y1="103.00" x2="149.00" y2="110.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="155.30" cy="110.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="278.00" y1="103.00" x2="278.00" y2="117.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="269.60" cy="110.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<path d="M405.00,98.00 L630.00,98.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="91.00" x2="616.00" y2="98.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="105.00" x2="616.00" y2="98.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="609.70" cy="98.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="412.00" y1="105.00" x2="412.00" y2="91.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="416.20" y1="105.00" x2="416.20" y2="91.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M405.00,122.00 L630.00,122.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="115.00" x2="616.00" y2="122.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="129.00" x2="616.00" y2="122.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="609.70" cy="122.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="412.00" y1="129.00" x2="412.00" y2="115.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="420.40" cy="122.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<path d="M380.00,126.00 L380.00,225.00 L668.00,225.00 L668.00,304.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="675.00" y1="304.00" x2="668.00" y2="290.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="661.00" y1="304.00" x2="668.00" y2="290.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="668.00" cy="283.70" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="373.00" y1="133.00" x2="387.00" y2="133.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="373.00" y1="137.20" x2="387.00" y2="137.20" stroke="#000000" stroke-width="1.0"/>
+<path d="M320.00,126.00 L320.00,304.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="327.00" y1="304.00" x2="320.00" y2="290.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="313.00" y1="304.00" x2="320.00" y2="290.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="320.00" cy="283.70" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="313.00" y1="126.00" x2="320.00" y2="140.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="327.00" y1="126.00" x2="320.00" y2="140.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="320.00" cy="146.30" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<path d="M345.00,336.00 L345.00,494.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="352.00" y1="494.00" x2="345.00" y2="480.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="338.00" y1="494.00" x2="345.00" y2="480.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="345.00" cy="473.70" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="338.00" y1="343.00" x2="352.00" y2="343.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="338.00" y1="347.20" x2="352.00" y2="347.20" stroke="#000000" stroke-width="1.0"/>
+<path d="M405.00,320.00 L630.00,320.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="313.00" x2="616.00" y2="320.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="327.00" x2="616.00" y2="320.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="609.70" cy="320.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="412.00" y1="327.00" x2="412.00" y2="313.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="416.20" y1="327.00" x2="416.20" y2="313.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M712.00,126.00 L712.00,304.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="719.00" y1="304.00" x2="712.00" y2="290.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="705.00" y1="304.00" x2="712.00" y2="290.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="712.00" cy="283.70" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="705.00" y1="133.00" x2="719.00" y2="133.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="705.00" y1="137.20" x2="719.00" y2="137.20" stroke="#000000" stroke-width="1.0"/>
+<path d="M750.00,110.00 L930.00,110.00 L930.00,498.00 L750.00,498.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="750.00" y1="505.00" x2="764.00" y2="498.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="750.00" y1="491.00" x2="764.00" y2="498.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="770.30" cy="498.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="757.00" y1="117.00" x2="757.00" y2="103.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="761.20" y1="117.00" x2="761.20" y2="103.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M750.00,320.00 L970.00,320.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="970.00" y1="313.00" x2="956.00" y2="320.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="970.00" y1="327.00" x2="956.00" y2="320.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="952.50" y1="313.00" x2="952.50" y2="327.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="757.00" y1="327.00" x2="757.00" y2="313.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="761.20" y1="327.00" x2="761.20" y2="313.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M1030.00,336.00 L1030.00,522.00 L750.00,522.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="750.00" y1="529.00" x2="764.00" y2="522.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="750.00" y1="515.00" x2="764.00" y2="522.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="770.30" cy="522.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="1023.00" y1="343.00" x2="1037.00" y2="343.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="1023.00" y1="347.20" x2="1037.00" y2="347.20" stroke="#000000" stroke-width="1.0"/>
+<path d="M690.00,336.00 L690.00,494.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="697.00" y1="494.00" x2="690.00" y2="480.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="683.00" y1="494.00" x2="690.00" y2="480.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="690.00" cy="473.70" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="683.00" y1="343.00" x2="697.00" y2="343.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="683.00" y1="347.20" x2="697.00" y2="347.20" stroke="#000000" stroke-width="1.0"/>
+<path d="M405.00,520.00 L630.00,520.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="513.00" x2="616.00" y2="520.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="630.00" y1="527.00" x2="616.00" y2="520.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="609.70" cy="520.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="412.00" y1="527.00" x2="412.00" y2="513.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="416.20" y1="527.00" x2="416.20" y2="513.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M405.00,500.00 L445.00,500.00 L445.00,185.00 L660.00,185.00 L660.00,126.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="653.00" y1="126.00" x2="660.00" y2="140.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="667.00" y1="126.00" x2="660.00" y2="140.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="660.00" cy="146.30" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="405.00" y1="507.00" x2="419.00" y2="500.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="405.00" y1="493.00" x2="419.00" y2="500.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="425.30" cy="500.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<path d="M690.00,526.00 L690.00,644.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="697.00" y1="644.00" x2="690.00" y2="630.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="683.00" y1="644.00" x2="690.00" y2="630.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="690.00" cy="623.70" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="683.00" y1="533.00" x2="697.00" y2="533.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="683.00" y1="537.20" x2="697.00" y2="537.20" stroke="#000000" stroke-width="1.0"/>
+<path d="M445.00,415.00 L519.30,415.00" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="1.4 5.6"/>
+<foreignObject x="-29.80" y="15.00" width="1189.60" height="27.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:1189.60px;height:27.00px;display:flex;justify-content:center;align-items:flex-start;padding:0.0px 2.0px 0.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:20.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:nowrap;text-align:center;word-wrap:break-word;max-width:100%">ERD overview (entities and relationships)</div></div></foreignObject>
+<foreignObject x="15.00" y="94.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">AuditLog</div></div></foreignObject>
+<foreignObject x="285.00" y="94.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Member</div></div></foreignObject>
+<foreignObject x="630.00" y="94.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Firmware</div></div></foreignObject>
+<foreignObject x="285.00" y="304.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">DeviceGroup</div></div></foreignObject>
+<foreignObject x="630.00" y="304.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Campaign</div></div></foreignObject>
+<foreignObject x="970.00" y="304.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Wave</div></div></foreignObject>
+<foreignObject x="285.00" y="494.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Device</div></div></foreignObject>
+<foreignObject x="630.00" y="494.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">DeviceTask</div></div></foreignObject>
+<foreignObject x="630.00" y="644.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">TaskEvent</div></div></foreignObject>
+<foreignObject x="519.30" y="376.00" width="141.40" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:141.40px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">FirmwareHistory</div></div></foreignObject>
+<foreignObject x="519.30" y="408.00" width="541.40" height="46.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:541.40px;height:46.00px;display:flex;justify-content:flex-start;align-items:flex-start;padding:6.0px 402.0px 2.0px 10.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:left;word-wrap:break-word;max-width:100%">installedAt<br/>removedAt</div></div></foreignObject>
+<foreignObject x="-390.00" y="-201.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">&lt; performs</div></div></foreignObject>
+<foreignObject x="-82.50" y="-213.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">uploads &gt;</div></div></foreignObject>
+<foreignObject x="-82.50" y="-164.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">approves &gt;</div></div></foreignObject>
+<foreignObject x="-76.00" y="-86.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">creates &gt;</div></div></foreignObject>
+<foreignObject x="-318.10" y="-85.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">manages &gt;</div></div></foreignObject>
+<foreignObject x="-216.10" y="114.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">contains &gt;</div></div></foreignObject>
+<foreignObject x="-95.30" y="7.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">is targeted by &gt;</div></div></foreignObject>
+<foreignObject x="167.10" y="-85.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">is deployed by &gt;</div></div></foreignObject>
+<foreignObject x="402.90" y="-105.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">is target version of &gt;</div></div></foreignObject>
+<foreignObject x="219.10" y="7.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">consists of &gt;</div></div></foreignObject>
+<foreignObject x="290.00" y="210.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">&lt; contains</div></div></foreignObject>
+<foreignObject x="124.50" y="70.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">spawns &gt;</div></div></foreignObject>
+<foreignObject x="-82.50" y="208.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">receives &gt;</div></div></foreignObject>
+<foreignObject x="-47.50" y="-126.30" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">has run &gt;</div></div></foreignObject>
+<foreignObject x="127.00" y="284.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">records &gt;</div></div></foreignObject>
+</svg>

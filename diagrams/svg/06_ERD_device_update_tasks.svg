@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="600" viewBox="0 0 1170 600">
+<rect x="0" y="0" width="1170.0" height="600.0" fill="#FFFFFF"/>
+<rect x="90.0" y="114.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="90.0" y="284.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="90.0" y="344.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="90.0" y="514.0" width="120.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="620.0" y="214.5" width="120.0" height="231.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="620.0" y="214.5" width="120.0" height="32.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="980.0" y="257.0" width="120.0" height="146.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<rect x="980.0" y="257.0" width="120.0" height="32.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<path d="M210.00,130.00 L430.00,130.00 L430.00,240.00 L620.00,240.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="233.00" x2="606.00" y2="240.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="247.00" x2="606.00" y2="240.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="599.70" cy="240.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="217.00" y1="137.00" x2="217.00" y2="123.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="221.20" y1="137.00" x2="221.20" y2="123.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M210.00,300.00 L620.00,299.99" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="292.99" x2="606.00" y2="299.99" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="306.99" x2="606.00" y2="299.99" stroke="#000000" stroke-width="1.0"/>
+<circle cx="599.70" cy="299.99" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="217.00" y1="307.00" x2="217.00" y2="293.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="221.20" y1="307.00" x2="221.20" y2="293.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M210.00,360.00 L620.00,360.01" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="353.01" x2="606.00" y2="360.01" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="367.01" x2="606.00" y2="360.01" stroke="#000000" stroke-width="1.0"/>
+<circle cx="599.70" cy="360.01" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="217.00" y1="367.00" x2="217.00" y2="353.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="221.20" y1="367.00" x2="221.20" y2="353.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M210.00,530.00 L430.00,530.00 L430.00,420.00 L620.00,420.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="413.00" x2="606.00" y2="420.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="620.00" y1="427.00" x2="606.00" y2="420.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="599.70" cy="420.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="217.00" y1="537.00" x2="217.00" y2="523.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="221.20" y1="537.00" x2="221.20" y2="523.00" stroke="#000000" stroke-width="1.0"/>
+<path d="M740.00,330.00 L980.00,330.00" fill="none" stroke="#000000" stroke-width="1.0"/>
+<line x1="980.00" y1="323.00" x2="966.00" y2="330.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="980.00" y1="337.00" x2="966.00" y2="330.00" stroke="#000000" stroke-width="1.0"/>
+<circle cx="959.70" cy="330.00" r="3.50" fill="#FFFFFF" stroke="#000000" stroke-width="1.0"/>
+<line x1="747.00" y1="337.00" x2="747.00" y2="323.00" stroke="#000000" stroke-width="1.0"/>
+<line x1="751.20" y1="337.00" x2="751.20" y2="323.00" stroke="#000000" stroke-width="1.0"/>
+<foreignObject x="63.40" y="15.00" width="1043.20" height="27.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:1043.20px;height:27.00px;display:flex;justify-content:center;align-items:flex-start;padding:0.0px 2.0px 0.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:20.0px;color:#000000;line-height:1.2;font-weight:bold;white-space:nowrap;text-align:center;word-wrap:break-word;max-width:100%">ERD: device update tasks</div></div></foreignObject>
+<foreignObject x="90.00" y="114.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Campaign</div></div></foreignObject>
+<foreignObject x="90.00" y="284.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Wave</div></div></foreignObject>
+<foreignObject x="90.00" y="344.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Device</div></div></foreignObject>
+<foreignObject x="90.00" y="514.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">Firmware</div></div></foreignObject>
+<foreignObject x="620.00" y="214.50" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">DeviceTask</div></div></foreignObject>
+<foreignObject x="620.00" y="246.50" width="520.00" height="199.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:520.00px;height:199.00px;display:flex;justify-content:flex-start;align-items:flex-start;padding:6.0px 402.0px 2.0px 10.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:left;word-wrap:break-word;max-width:100%"><u>id</u><br/>status<br/>attemptCount<br/>errorCode<br/>lockHeld<br/>hadIncident<br/>timedOutFrom<br/>nextAttemptAt<br/>deadlineAt<br/>startedAt<br/>finishedAt</div></div></foreignObject>
+<foreignObject x="980.00" y="257.00" width="120.00" height="32.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:120.00px;height:32.00px;display:flex;justify-content:center;align-items:center;padding:2.0px 2.0px 2.0px 2.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:14.0px;color:#000000;line-height:1.2;white-space:normal;text-align:center;word-wrap:break-word;max-width:100%">TaskEvent</div></div></foreignObject>
+<foreignObject x="980.00" y="289.00" width="520.00" height="114.00" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" style="box-sizing:border-box;width:520.00px;height:114.00px;display:flex;justify-content:flex-start;align-items:flex-start;padding:6.0px 402.0px 2.0px 10.0px;overflow:visible"><div style="font-family:Helvetica, Arial, 'Liberation Sans', sans-serif;font-size:13.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:left;word-wrap:break-word;max-width:100%"><u>id</u><br/>attempt<br/>fromStatus<br/>toStatus<br/>errorCode<br/>createdAt</div></div></foreignObject>
+<foreignObject x="-280.00" y="-182.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">spawns &gt;</div></div></foreignObject>
+<foreignObject x="-185.00" y="-12.20" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">contains &gt;</div></div></foreignObject>
+<foreignObject x="-185.00" y="47.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">receives &gt;</div></div></foreignObject>
+<foreignObject x="-280.00" y="217.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">is target version of &gt;</div></div></foreignObject>
+<foreignObject x="260.00" y="18.80" width="1200" height="600"><div xmlns="http://www.w3.org/1999/xhtml" style="width:1200px;height:600px;display:flex;align-items:center;justify-content:center;"><div style="font-family:'Times New Roman', serif;font-size:15.0px;color:#000000;line-height:1.2;white-space:nowrap;text-align:center;background:#ffffff;padding:0 1px">records &gt;</div></div></foreignObject>
+</svg>
